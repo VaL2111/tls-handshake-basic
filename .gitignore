@@ -4,6 +4,7 @@
 /build
 /manual
 /received-files
+/sent-files
 
 # TypeScript build cache
 *.tsbuildinfo

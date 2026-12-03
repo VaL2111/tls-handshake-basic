@@ -13,6 +13,7 @@
     "start:dev": "nest start --watch",
     "start:debug": "nest start --debug --watch",
     "start:prod": "node dist/main",
+    "client": "node -r ts-node/register src/client/cli-client.ts",
     "lint": "oxlint --type-aware src/",
     "test": "node -r ts-node/register --test \"src/**/*.spec.ts\""
   },
